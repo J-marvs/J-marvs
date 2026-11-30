@@ -2,7 +2,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://tenor.com/view/computer-pressing-buttons-hacker-hacking-gif-616683848060071562" />
+<img data-importer="image" align="right" height="150" src="https://cdnb.artstation.com/p/assets/images/images/058/670/031/original/josue-pimenta-retro-computer.gif?1674689993"  />
 
 ###
 
