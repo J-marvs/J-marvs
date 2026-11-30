@@ -2,8 +2,6 @@
   <img data-importer="image" height="150" src="https://cdnb.artstation.com/p/assets/images/images/058/670/031/original/josue-pimenta-retro-computer.gif?1674689993"  />
 </div>
 
-###
-
 <div data-importer="socials" align="center">
   <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="facebook logo"  />
   <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
@@ -12,7 +10,7 @@
 
 ###
 
-<h1 data-importer="text" align="center">hey there 👋</h1>
+<h1 data-importer="text" align="center">Welcome to my Profile!</h1>
 
 
 <h3 data-importer="text" align="left">👩‍💻  About Me</h3>
