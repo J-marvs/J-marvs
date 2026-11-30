@@ -2,7 +2,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="<div class="tenor-gif-embed" data-postid="616683848060071562" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/computer-pressing-buttons-hacker-hacking-gif-616683848060071562">Computer Pressing Sticker</a>from <a href="https://tenor.com/search/computer-stickers">Computer Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>"  />
+<img data-importer="image" align="right" height="150" src="https://tenor.com/view/computer-pressing-buttons-hacker-hacking-gif-616683848060071562" />
 
 ###
 
