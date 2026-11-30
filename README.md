@@ -15,7 +15,7 @@
 
 <h3 data-importer="text" align="left">👩‍💻  About Me</h3>
 
-<p data-importer="text" align="left"><br>I'm a Diploma in Information Technology student from **Polytechnic University of the Philippines (PUP)**.<br><br>- 🔭 I'm working on web and mobile application development projects.<br>- 💻 I'm skilled in HTML, CSS, JavaScript, Java, C, C++, and Python.<br>- 📚 I'm currently learning Flutter, Dart, Laravel, React, and API integration.<br>- 🎨 I enjoy UI/UX design, exploring new technologies, and creating practical applications.<br>- ⚡ In my free time, I enjoy coding, designing, playing online games, and learning new things.</p>
+<p data-importer="text" align="left"><br>I'm a Diploma in Information Technology student from Polytechnic University of the Philippines (PUP).<br><br>- 🔭 I'm working on web and mobile application development projects.<br>- 💻 I'm skilled in HTML, CSS, JavaScript, Java, C, C++, and Python.<br>- 📚 I'm currently learning Flutter, Dart, Laravel, React, and API integration.<br>- 🎨 I enjoy UI/UX design, exploring new technologies, and creating practical applications.<br>- ⚡ In my free time, I enjoy coding, designing, playing online games, and learning new things.</p>
 
 
 
